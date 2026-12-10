@@ -23,7 +23,7 @@
       matchDatasources: ["github-tags"],
       matchPackageNames: ["the-draupnir-project/Draupnir"],
       matchFileNames: ["docs/**/*.md"],
-      automerge: false,
+      automerge: true,
     },
   ],
 }
